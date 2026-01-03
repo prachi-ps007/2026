@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(2, 2, 2);
+}
+svg path:hover {
+    stroke: #bdffc2;
+    stroke-width:7;
+    fill: rgb(44,255,5);
+}
+
+svg path {
+    stroke: rgb(44,255,5);
+    stroke-width:1.2;
+    fill: rgb(0,0,0);
+}
+
+svg{
+    width:1500px;
+    height:800px;
+}
+
+div{
+    height:45px;
+    width:450px;
+    border: 3.4px solid rgb(255, 255, 255);
+    border-radius: 30px;
+    position:absolute;
+    bottom:20px;
+    left:600px;
+    color: rgb(44,255,5);
+    text-align: center;
+    font-size: 27px;
+    font-family: 'Barlow Condensed', sans-serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
